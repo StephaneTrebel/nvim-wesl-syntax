@@ -1,6 +1,6 @@
 # nvim-wesl-syntax
 
-Syntax highlighting for [WESL](https://wesl-lang.dev/) shaders in Neovim 0.12. The plugin detects `*.wesl` files and starts Tree-sitter using the upstream [WESL grammar and Neovim queries](https://github.com/webgpu-tools/tree-sitter-wesl). It does not change `*.wgsl` handling and does not require an LSP or CoC.
+Syntax highlighting for [WESL](https://wesl-lang.dev/) shaders in Neovim 0.12. The plugin detects `*.wesl` files and starts Tree-sitter using the upstream [WESL grammar and Neovim queries](https://github.com/webgpu-tools/tree-sitter-wesl). It does not change `*.wgsl` handling and does not require an LSP or [Conquer of Completion](https://github.com/neoclide/coc.nvim).
 
 ## Install
 
